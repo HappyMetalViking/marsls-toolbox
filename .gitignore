@@ -1,0 +1,33 @@
+﻿# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+config.json
+
+# Runtime data and generated exports
+data/
+outputs/
+*.log
+*.out.log
+*.err.log
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Local Codex/workspace metadata
+.agents/
+.codex/
+tmp-warera-app/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Windows reserved accidental file
+CON

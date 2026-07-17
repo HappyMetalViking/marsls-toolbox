@@ -1,0 +1,17 @@
+﻿{
+  "name": "warera-api-tool",
+  "version": "0.1.0",
+  "description": "Local WarEra analysis toolbox",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "ui": "node src/server.mjs",
+    "warera": "node src/warera-tool.mjs",
+    "countries": "node src/warera-tool.mjs call country.getAllCountries '{}'",
+    "latest-articles": "node src/warera-tool.mjs paginate article.getArticlesPaginated '{\"type\":\"last\",\"limit\":20}' --max-pages 1"
+  },
+  "dependencies": {
+    "@wareraprojects/api": "latest"
+  }
+}
